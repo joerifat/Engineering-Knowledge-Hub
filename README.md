@@ -187,7 +187,7 @@ sequenceDiagram
         API->>N: report.approved
         N->>N: Distribute approved report
     else Rejected or expired
-        API->>API: Record outcome; block finalization
+        API->>API: Record outcome and block finalization
     end
 ```
 
