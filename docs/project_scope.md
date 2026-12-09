@@ -1,6 +1,6 @@
 # Engineering Knowledge Hub — project scope
 
-Step 01 · Proposed scope for owner review · Based on Engineering Knowledge Hub V3, slides 3–4, 15–20, 27–31 and 63–64.
+Step 01 · V3 release sequence approved · Based on Engineering Knowledge Hub V3, slides 3–4, 15–20, 27–31 and 63–64.
 
 ## Problem and users
 
@@ -33,7 +33,7 @@ These proposed permissions distinguish project membership from job title. Mainte
 
 The first demo runs from Streamlit through FastAPI. A user uploads a text PDF, checks its status, asks a question and reads its evidence. Use public documents cleared for the intended use, appropriately licensed documents, or clearly labeled synthetic fixtures. Record provenance before including data in the portfolio. Customer documents are outside the demo scope.
 
-The V2 scope lists exact-identifier search and automatic selection of the current approved revision as MVP requirements. **Proposed V3 staging for owner review:** use a single identified revision per document family in the V0.1 demo. Display that revision and require evidence for the specific equipment tag in every answer. A similar tag cannot support a claim about the requested equipment. Dedicated exact-term search comes in Step 18 and automatic current-approved selection in Step 26. Cross-language questions remain part of the project and should be tracked separately from same-language questions.
+The V2 scope lists exact-identifier search and automatic selection of the current approved revision as MVP requirements. Following the project owner’s V3 sequencing decision, use a single identified revision per document family in the V0.1 demo. Display that revision and require evidence for the specific equipment tag in every answer. A similar tag cannot support a claim about the requested equipment. Dedicated exact-term search comes in Step 18 and automatic current-approved selection in Step 26. Cross-language questions remain part of the project and should be tracked separately from same-language questions.
 
 V0.1 detects scanned or empty pages and surfaces the limitation. OCR, historical revision comparison, agent execution and external report delivery belong to later releases. Vision Q&A, read-only MCP, GraphRAG and managed or multi-agent experiments are optional. The roadmap requires human review before distributing a consequential report.
 
