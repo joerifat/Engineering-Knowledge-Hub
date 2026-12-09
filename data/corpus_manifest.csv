@@ -1,0 +1,5 @@
+id,revision,language,kind,synthetic,pdf_pages,source,sha256,usage
+OSHA-3120,2002 revised,en,maintenance guidance,false,45,https://www.osha.gov/sites/default/files/publications/osha3120.pdf,3ea7380fa10860417ed30720eaf8beb7a85d106e3dafb97b880001df6552767b,development
+OSHA-3838,3838-11R 2026,ar,workplace poster,false,1,https://www.osha.gov/sites/default/files/publications/OSHA3838.pdf,e7b581bb7671a3c73062e7da64faecdbfcd7dc025e52df631115ff3855afa804,development
+SIM-PDS-001,01,ar,document-control specification,true,1,fixtures/SIM-PDS-001-R01.pdf,1c0cba7ee94471e82c793f39830d9eac5f102bf8440c1a19ddfa26c8d021afa6,revision comparison
+SIM-PDS-001,02,ar,document-control specification,true,1,fixtures/SIM-PDS-001-R02.pdf,5dead163def06e62d33f3453fc9011816f1925711057f90f2512757ae6fc4d95,development
