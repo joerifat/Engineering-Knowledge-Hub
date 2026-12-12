@@ -13,7 +13,7 @@ async def global_exception_handler(
 ) -> JSONResponse:
 
     logger.exception(
-        "Unhandled Exception Occurred",
+        "Unhandled exception during %s %s",
         request.method,
         request.url.path,
     )

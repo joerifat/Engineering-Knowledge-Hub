@@ -112,7 +112,6 @@ temp/
 # Application uploads / generated data
 # ------------------------------------------------------------
 uploads/
-data/
 storage/
 
 
@@ -216,3 +215,6 @@ dist-ssr/
 # ------------------------------------------------------------
 .local/
 .cache/
+
+# Ignore raw PDF documents
+data/raw/**/*.pdf
